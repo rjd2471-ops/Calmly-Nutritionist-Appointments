@@ -2,6 +2,8 @@
 
 Calmly is a two-sided appointment scheduling and practice management web application built for a private clinical nutritionist and her clients. It solves the critical healthcare scheduling challenge where 1 in 4 clients fail to attend consultations without prior notice.
 
+## Live Link:- https://calmly-nutritionist-appointments.vercel.app/
+
 ## Architecture & System Overview
 
 ```mermaid
